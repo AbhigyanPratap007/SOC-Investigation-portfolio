@@ -6,8 +6,6 @@ My aim was to understand why an alert was raised, determine whether the activity
 
 ## How I approach an alert
 
-Following Amit Gupta's School of SOC approach, I ask myself:
-
 1. What happened, and why did the alert trigger?
 2. Could there be a legitimate explanation as well as a malicious one?
 3. Which logs can help me test those explanations?
